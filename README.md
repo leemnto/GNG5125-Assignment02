@@ -3,6 +3,7 @@ Text Data Partitioning – Individual Practice
 1. Objective
 
 The objective of this assignment is to prepare a structured text dataset by partitioning digital books from Project Gutenberg into fixed-length text records. The dataset is intended for further text analysis and machine learning tasks.
+
 2. Data Source
 
 Three public-domain books were obtained from Project Gutenberg in plain text format:
@@ -14,6 +15,7 @@ pg84.txt
 pg77813.txt
 
 All files are located in the project directory.
+
 3. Methodology
 
 The following steps were applied to each book:
@@ -44,6 +46,7 @@ Label c: pg77813.txt
 
 Data Serialization
 All records were stored in a Pandas DataFrame and serialized into a CSV file.
+
 4. Output
 
 The final output file is:
@@ -55,12 +58,14 @@ The dataset contains the following columns:
 text: a 100-word text segment
 
 label: the book identifier (a, b, or c)
+
 5. How to Run the Program
 
 Ensure that all book files and the Python script are in the same directory.
 Run the following command:
 
 python text_partitioning.py
+
 6. Tools and Libraries Used
 
 Python 3
